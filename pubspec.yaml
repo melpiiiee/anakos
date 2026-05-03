@@ -1,0 +1,28 @@
+name: anakos_app
+description: "Aplikasi Informasi dan Manajemen Kos berbasis Flutter dan Supabase"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Package utama untuk integrasi Supabase
+  supabase_flutter: ^2.0.0
+  # Opsional: Untuk navigasi dan desain yang lebih modern
+  google_nav_bar: ^5.0.6
+  # Opsional: Untuk menampilkan gambar dari URL/Firebase Storage
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Jika nanti kamu menambahkan aset gambar lokal, aktifkan di sini:
+  # assets:
+  #   - assets/images/
